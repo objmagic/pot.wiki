@@ -1,4 +1,27 @@
 ### Papers
 
+* **[Packrat Parsers Can Support Left Recursion](http://web.cs.ucla.edu/~todd/research/pepm08.pdf)**  
+  by Alessandro Warth, James R. Douglass, and Todd Millstein
 
-### Blog artcles
+* **[A Gentle Introduction to Multi-stage Programming]
+    (http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf)**  
+  by Walid Taha
+
+* **[Parsing Expression Grammars:
+     A Recognition-Based Syntactic Foundation]
+    (http://www.bford.info/pub/lang/peg.pdf)**  
+  by Bryan Ford
+
+* **[Accelerating Parser Combinators with Macros](http://infoscience.epfl.ch/record/200905/files/p7-beguet.pdf)**  
+  by Eric Béguet and Manohar Jonnalagedda
+
+* **[Staged Parser Combinators for Efficient Data Processing](http://infoscience.epfl.ch/record/203076/files/p637-jonnalagedda.pdf)**  
+  by Manohar Jonnalagedda, Thierry Coppey, Sandro Stucki, Tiark Rompf, and Martin Odersky
+
+### Blog articles
+* **[MetaOCaml -- an OCaml dialect for multi-stage programming](http://okmij.org/ftp/meta-programming/)**  
+  by Oleg Kiselyov
+
+### Others
+* **[Notebooks for L28 (Advanced Functional Programming)](http://ocamllabs.github.io/iocamljs/)**  
+  by Jeremy Yallop
