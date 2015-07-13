@@ -27,7 +27,7 @@
 * **[MetaOCaml -- an OCaml dialect for multi-stage programming](http://okmij.org/ftp/meta-programming/)**  
   by Oleg Kiselyov
 
-* **[Let-insertion without pain or fear or guilt](http://okmij.org/ftp/meta-programming/#let-insert)*  
+* **[Let-insertion without pain or fear or guilt](http://okmij.org/ftp/meta-programming/#let-insert)**   
   by Oleg Kiselyov
 
 ### Others
