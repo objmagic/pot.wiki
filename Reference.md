@@ -23,6 +23,9 @@
     (http://www.staff.science.uu.nl/~swier101/Papers/1996/DetErrCorrComPars.pdf)**  
   by S. Doaitse Swierstra and Luc Duponcheel
 
+* **[Packrat Parsing:Simple, Powerful, Lazy, Linear Time](http://www.bford.info/pub/lang/packrat-icfp02.pdf)**  
+  by Bryan Ford
+
 ### Blog articles
 * **[MetaOCaml -- an OCaml dialect for multi-stage programming](http://okmij.org/ftp/meta-programming/)**  
   by Oleg Kiselyov
