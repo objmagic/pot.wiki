@@ -10,4 +10,4 @@ Can generate code for basic operation, i.e., literal, left, right, repetition
 
 - [ ] Handle left recursion
 
-- [ ] Eliminate backtracking, deterministic
+- [ ] Eliminate backtracking, deterministic (optional? packrat parsing, GLR?)
