@@ -15,8 +15,13 @@
 * **[Accelerating Parser Combinators with Macros](http://infoscience.epfl.ch/record/200905/files/p7-beguet.pdf)**  
   by Eric Béguet and Manohar Jonnalagedda
 
-* **[Staged Parser Combinators for Efficient Data Processing](http://infoscience.epfl.ch/record/203076/files/p637-jonnalagedda.pdf)**  
+* **[Staged Parser Combinators for Efficient Data Processing]
+    (http://infoscience.epfl.ch/record/203076/files/p637-jonnalagedda.pdf)**  
   by Manohar Jonnalagedda, Thierry Coppey, Sandro Stucki, Tiark Rompf, and Martin Odersky
+
+* **[Deterministic, Error-Correcting Combinator Parsers]
+    (http://www.staff.science.uu.nl/~swier101/Papers/1996/DetErrCorrComPars.pdf)**  
+  by S. Doaitse Swierstra and Luc Duponcheel
 
 ### Blog articles
 * **[MetaOCaml -- an OCaml dialect for multi-stage programming](http://okmij.org/ftp/meta-programming/)**  
