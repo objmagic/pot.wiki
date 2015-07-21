@@ -1,6 +1,6 @@
 #### Introduction
 
-``P`` is a parser generator with the following features
+``Pot`` is a parser generator with the following features
 * generating optimized parsing code 
 * providing parser-combinator-like interface to allow user write parser conveniently
 * type-safe code generation with MetaOCaml  
