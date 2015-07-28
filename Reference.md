@@ -36,3 +36,7 @@
 ### Others
 * **[Notebooks for L28 (Advanced Functional Programming)](http://ocamllabs.github.io/iocamljs/)**  
   by Jeremy Yallop
+
+### Yet to be read
+* **[Parsec: Direct Style Monadic Parser Combinators For The Real World](http://dspace.library.uu.nl/bitstream/handle/1874/2535/2001-35.pdf?sequence=1)**  
+  by Daan Leijen, Erik Meijer
