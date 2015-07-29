@@ -33,6 +33,9 @@
 * **[Let-insertion without pain or fear or guilt](http://okmij.org/ftp/meta-programming/#let-insert)**   
   by Oleg Kiselyov
 
+* **[Parsec: Direct Style Monadic Parser Combinators For The Real World](http://dspace.library.uu.nl/bitstream/handle/1874/2535/2001-35.pdf?sequence=1)**  
+  by Daan Leijen, Erik Meijer
+
 ### Others
 * **[Notebooks for L28 (Advanced Functional Programming)](http://ocamllabs.github.io/iocamljs/)**  
   by Jeremy Yallop
@@ -41,8 +44,6 @@
   (Note: this is similar to L28 Assignment 3, question 1(a)(iv))  
 
 ### Yet to be read
-* **[Parsec: Direct Style Monadic Parser Combinators For The Real World](http://dspace.library.uu.nl/bitstream/handle/1874/2535/2001-35.pdf?sequence=1)**  
-  by Daan Leijen, Erik Meijer
 
 * **[Explicitly Recursive Grammar Combinators](http://download.springer.com/static/pdf/74/bok%253A978-3-642-18378-2.pdf?originUrl=http%3A%2F%2Flink.springer.com%2Fbook%2F10.1007%2F978-3-642-18378-2&token2=exp=1438180168~acl=%2Fstatic%2Fpdf%2F74%2Fbok%25253A978-3-642-18378-2.pdf%3ForiginUrl%3Dhttp%253A%252F%252Flink.springer.com%252Fbook%252F10.1007%252F978-3-642-18378-2*~hmac=0c3d691a882382ad229408cb21ba18b35c06ad25de2e1ed61213dcb5a4ba04de#page=92)**  
   by Dominique Devriese and Frank Piessens
