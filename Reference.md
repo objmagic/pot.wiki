@@ -37,6 +37,9 @@
 * **[Notebooks for L28 (Advanced Functional Programming)](http://ocamllabs.github.io/iocamljs/)**  
   by Jeremy Yallop
 
+* **[What are the benefits of applicative parsing over monadic parsing?](http://stackoverflow.com/questions/7861903/what-are-the-benefits-of-applicative-parsing-over-monadic-parsing)**  
+  (Note: this is similar to L28 Assignment 3, question 1(a)(iv))  
+
 ### Yet to be read
 * **[Parsec: Direct Style Monadic Parser Combinators For The Real World](http://dspace.library.uu.nl/bitstream/handle/1874/2535/2001-35.pdf?sequence=1)**  
   by Daan Leijen, Erik Meijer
