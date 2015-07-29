@@ -8,7 +8,7 @@ Can generate code for basic operation, i.e., literal, left, right, repetition
 
 - [x] Can handle recursive grammar expression, generates meta information
 
-- [ ] Generate parser code for recursive grammar
+- [x] Generate parser code for recursive grammar
 
 - [ ] Handle left recursion
 
