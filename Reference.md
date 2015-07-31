@@ -1,7 +1,6 @@
 ### Papers
 
-* **[Packrat Parsers Can Support Left Recursion](http://web.cs.ucla.edu/~todd/research/pepm08.pdf)**  
-  by Alessandro Warth, James R. Douglass, and Todd Millstein
+
 
 * **[A Gentle Introduction to Multi-stage Programming]
     (http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf)**  
@@ -50,3 +49,6 @@
 
 * **[Pickler Combinators](http://research.microsoft.com/en-us/um/people/akenn/fun/picklercombinators.pdf)**  
   by Andrew J. Kennedy
+
+* **[Packrat Parsers Can Support Left Recursion](http://web.cs.ucla.edu/~todd/research/pepm08.pdf)**  
+  by Alessandro Warth, James R. Douglass, and Todd Millstein
