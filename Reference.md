@@ -52,3 +52,13 @@
 
 * **[Packrat Parsers Can Support Left Recursion](http://web.cs.ucla.edu/~todd/research/pepm08.pdf)**  
   by Alessandro Warth, James R. Douglass, and Todd Millstein
+
+* **[The Essence of LR Parsing](http://www.deinprogramm.de/sperber/papers/lr-essence-pepm.pdf)**  
+  by Michael Sperber and Peter Thiemann
+
+* **[A practical general method for constructing LR(k) parsers](http://link.springer.com/article/10.1007%2FBF00290336)**  
+  by David Pager
+
+* **[Initializing Mutually Referential Abstract
+Objects: The Value Recursion Challenge](http://research.microsoft.com/pubs/79951/valrec-final-ml-workshop.pdf)**  
+  by Don Syme
