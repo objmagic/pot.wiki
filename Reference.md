@@ -62,3 +62,6 @@
 * **[Initializing Mutually Referential Abstract
 Objects: The Value Recursion Challenge](http://research.microsoft.com/pubs/79951/valrec-final-ml-workshop.pdf)**  
   by Don Syme
+
+* **[Towards efficient, typed LR parsers](http://gallium.inria.fr/~fpottier/publis/fpottier-regis-gianas-typed-lr.pdf)**  
+  by Francois Pottier and Yann Regis-Gianas
