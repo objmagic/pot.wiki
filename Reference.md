@@ -42,6 +42,8 @@
 * **[What are the benefits of applicative parsing over monadic parsing?](http://stackoverflow.com/questions/7861903/what-are-the-benefits-of-applicative-parsing-over-monadic-parsing)**  
   (Note: this is similar to L28 Assignment 3, question 1(a)(iv))  
 
+* **[Towards efficient, typed LR parsers](http://gallium.inria.fr/~fpottier/publis/fpottier-regis-gianas-typed-lr.pdf)**  
+  by Francois Pottier and Yann Regis-Gianas
 ### Yet to be read
 
 * **[Explicitly Recursive Grammar Combinators](http://download.springer.com/static/pdf/74/bok%253A978-3-642-18378-2.pdf?originUrl=http%3A%2F%2Flink.springer.com%2Fbook%2F10.1007%2F978-3-642-18378-2&token2=exp=1438180168~acl=%2Fstatic%2Fpdf%2F74%2Fbok%25253A978-3-642-18378-2.pdf%3ForiginUrl%3Dhttp%253A%252F%252Flink.springer.com%252Fbook%252F10.1007%252F978-3-642-18378-2*~hmac=0c3d691a882382ad229408cb21ba18b35c06ad25de2e1ed61213dcb5a4ba04de#page=92)**  
@@ -63,5 +65,3 @@
 Objects: The Value Recursion Challenge](http://research.microsoft.com/pubs/79951/valrec-final-ml-workshop.pdf)**  
   by Don Syme
 
-* **[Towards efficient, typed LR parsers](http://gallium.inria.fr/~fpottier/publis/fpottier-regis-gianas-typed-lr.pdf)**  
-  by Francois Pottier and Yann Regis-Gianas
