@@ -73,3 +73,9 @@ A better model for shallow parser DSLs](https://lirias.kuleuven.be/bitstream/123
 
 * **[Pure Functional Parsing, an advanced tutorial (Chapter 8, Grammar-collecting Parser Combinators)](http://www.cse.chalmers.se/~peb/pubs/Ljunglof2002a%20-%20Pure%20Functional%20Parsing%20--%20an%20advanced.pdf)**  
   by Peter Ljunglof
+
+* **[Efficient Tabular LR Parsing](http://www.aclweb.org/anthology/P96-1032)**  
+  by Mark-Jan Nederhof and Giorgio Satta
+
+* **[Tabular Parsing](http://research.nii.ac.jp/~kanazawa/FormalGrammar/lecture3.pdf)**  
+  by Makoto Kanazawa
