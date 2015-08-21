@@ -79,3 +79,6 @@ A better model for shallow parser DSLs](https://lirias.kuleuven.be/bitstream/123
 
 * **[Tabular Parsing](http://research.nii.ac.jp/~kanazawa/FormalGrammar/lecture3.pdf)**  
   by Makoto Kanazawa
+
+* **[Construction Methods of LR Parsers](http://repository.upenn.edu/cis_reports/725/)**  
+  by Karl Max Schimpf
